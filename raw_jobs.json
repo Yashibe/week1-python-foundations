@@ -1,0 +1,60 @@
+[
+  {
+    "title": "Junior AI Engineer",
+    "company": "TechNova AI",
+    "city": "Pune",
+    "salary_lpa": 9.5
+  },
+  {
+    "title": "Data Analyst",
+    "company": "FinEdge Analytics",
+    "city": "Bengaluru",
+    "salary_lpa": 6.0
+  },
+  {
+    "title": "GenAI Developer",
+    "company": "CloudScale Labs",
+    "city": "pune",
+    "salary_lpa": 11.0
+  },
+  {
+    "title": "Backend Python Developer",
+    "company": "CoreSystems",
+    "salary_lpa": 8.5
+  },
+  {
+    "title": "ML Engineer Intern",
+    "company": "NeuralCraft",
+    "city": null,
+    "salary_lpa": 4.5
+  },
+  {
+    "title": "Applied AI Engineer",
+    "company": "PuneTech GCC",
+    "city": "  PUNE  "
+  },
+  {
+    "title": "Data Engineer",
+    "company": "DataFlow India",
+    "city": "Hyderabad",
+    "salary_lpa": 8.0
+  },
+  {
+    "title": "AI Automation Engineer",
+    "company": "NexaBuild",
+    "city": "Pune",
+    "salary_lpa": 10.5
+  },
+  {
+    "title": "Python Developer",
+    "company": "ByteWorks",
+    "city": "Mumbai",
+    "salary_lpa": 7.0
+  },
+  {
+    "title": "LLM Ops Engineer",
+    "company": "SynthWave AI",
+    "city": "Remote",
+    "salary_lpa": 12.0
+  }
+]
