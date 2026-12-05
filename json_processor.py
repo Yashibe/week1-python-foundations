@@ -23,12 +23,12 @@ jobs = load_jobs("raw_jobs.json")
 
 result = filter_by_city(jobs, "Pune")
 
-salary = filter_by_min_salary(result, 10.0)
+hight_salary = filter_by_min_salary(result, 10.0)
 
 print(len(jobs))
 print(result)
 print(len(result))
-print(salary)
+print(hight_salary)
 
 save_jobs(result, "pune_jobs.json")
-save_jobs(salary, "high_paying_pune_jobs.json")
+save_jobs(hight_salary, "high_paying_pune_jobs.json")
