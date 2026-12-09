@@ -11,7 +11,7 @@ def main() -> None:
 
     url = f"https://api.github.com/users/{username}/repos"
     fetched_repos = fetch_repos(url)
-
+    
     extracted_summary = extract_summary(fetched_repos)
 
     save_summary(extracted_summary, output_file)

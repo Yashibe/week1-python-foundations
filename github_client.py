@@ -1,4 +1,6 @@
 import httpx
+from pydantic import ValidationError
+from models import RepoSummary
 
 def fetch_repos(url: str) -> list[dict]:
     try:
@@ -11,19 +13,16 @@ def fetch_repos(url: str) -> list[dict]:
     except httpx.HTTPStatusError as e:
         print(f"Server returned an error. {e.response.status_code}")
         return[]
-    except httpx.ReadError as e:
-        print(f"Network error occured {e}")
+    except httpx.RequestError as e:
+        print(f"Network error occurred {e}")
         return[]
 
-def extract_summary(repos: list[dict]) -> list[dict]:
-    result=[]
+def extract_summary(repos: list[dict]) -> list[RepoSummary]:
+    result = []
     for repo in repos:
-        result.append({
-
-            "name": repo.get("name"),
-            "language": repo.get("language"),
-            "stars": repo.get("stargazers_count"),
-            "url": repo.get("html_url")
-        })
+        try:
+            validated_repo = RepoSummary.model_validate(repo)
+            result.append(validated_repo)
+        except ValidationError as e:
+            print(f"skipping invalid repo record: {e}")
     return result
-

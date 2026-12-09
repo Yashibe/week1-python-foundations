@@ -2,31 +2,31 @@
   {
     "name": "boysenberry-repo-1",
     "language": null,
-    "stars": 497,
+    "stars": 496,
     "url": "https://github.com/octocat/boysenberry-repo-1"
   },
   {
     "name": "git-consortium",
     "language": null,
-    "stars": 640,
+    "stars": 639,
     "url": "https://github.com/octocat/git-consortium"
   },
   {
     "name": "hello-worId",
     "language": null,
-    "stars": 850,
+    "stars": 852,
     "url": "https://github.com/octocat/hello-worId"
   },
   {
     "name": "Hello-World",
     "language": null,
-    "stars": 4098,
+    "stars": 4118,
     "url": "https://github.com/octocat/Hello-World"
   },
   {
     "name": "linguist",
     "language": "Ruby",
-    "stars": 788,
+    "stars": 790,
     "url": "https://github.com/octocat/linguist"
   },
   {
@@ -38,13 +38,13 @@
   {
     "name": "Spoon-Knife",
     "language": "HTML",
-    "stars": 14267,
+    "stars": 14307,
     "url": "https://github.com/octocat/Spoon-Knife"
   },
   {
     "name": "test-repo1",
     "language": null,
-    "stars": 514,
+    "stars": 513,
     "url": "https://github.com/octocat/test-repo1"
   }
 ]
